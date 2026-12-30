@@ -411,6 +411,34 @@ nav a.active {
 .prose .stores { margin: 8px 0 16px; }
 .prose .stores a, .prose .stores a:hover { border-bottom: none; }
 
+.faq { border-bottom: 1px solid var(--color-border); }
+
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-text);
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; flex: none; font-size: 24px; line-height: 1; color: var(--color-accent); }
+.faq[open] summary::after { content: '\2212'; }
+.faq summary:hover { color: var(--color-accent); }
+.faq-answer { padding: 0 32px 6px 0; font-size: 17px; }
+.faq-answer ul { margin-top: 0; }
+
+.prose .faq-jump { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 20px 0 0; }
+.prose .faq-jump li { margin: 0; }
+.prose .faq-jump a { display: block; padding: 8px 14px; border: 1px solid var(--color-border); border-radius: 999px; font-size: 15px; }
+.prose .faq-jump a:hover { border-color: var(--color-accent); }
+
 .summary-box {
   background: var(--color-bg-elevated);
   border: 1px solid var(--color-border);
@@ -483,7 +511,7 @@ nav a.active {
   .site-header .wrap { height: 64px; }
   .brand { font-size: 19px; }
   .brand img { width: 32px; height: 32px; }
-  nav { gap: 18px; }
+  nav { gap: 14px; }
   nav a { font-size: 14px; }
 
   .hero h1 { font-size: 38px; }
@@ -507,7 +535,14 @@ nav a.active {
   .prose h2 { font-size: 20px; margin-top: 32px; }
 }
 
-@media (max-width: 360px) {
-  nav { gap: 14px; }
+/* The logo already links home, so drop the extra link on the smallest phones. */
+@media (max-width: 350px) {
+  nav a[href="/"] { display: none; }
+}
+
+@media (max-width: 380px) {
+  .site-header .wrap { gap: 10px; }
+  nav { gap: 11px; }
+  nav a { font-size: 13px; }
   .brand { font-size: 17px; }
 }

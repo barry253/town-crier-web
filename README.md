@@ -5,7 +5,8 @@ Public web content for Town Crier, the audio-first driving companion app for iPh
 ## What's here
 
 - **`index.html`** — landing page at `/`
-- **`support.html`** — support + FAQ at `/support`
+- **`faq.html`** — frequently asked questions at `/faq`
+- **`support.html`** — contact and support at `/support`
 - **`privacy.html`** — privacy policy at `/privacy`
 - **`delete-data.html`** — data deletion at `/delete-data`
 - **`style.css`** — site-wide stylesheet
