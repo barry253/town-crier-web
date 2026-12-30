@@ -277,12 +277,8 @@ nav a.active {
   object-fit: cover;
 }
 
-.feature img.top { object-position: top; }
-
-/* Second row: tall enough for the whole menu; crop CarPlay from the top so the Town Crier tile stays */
-.feature img.top,
-.feature img.map { height: 344px; }
-.feature img.map { object-position: bottom; }
+/* Screens with controls or maps show whole, never cropped */
+.feature img.whole { height: auto; }
 
 .feature-text { padding: 22px 24px 24px; }
 
@@ -473,8 +469,6 @@ nav a.active {
   .shot-town { order: -1; }
 
   .features { grid-template-columns: 1fr 1fr; }
-  .feature img.top { height: 320px; }
-  .feature img.map { height: auto; }
   .extras { grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
   .extras li { padding: 0; }
   .band-grid { grid-template-columns: 1fr; gap: 40px; }
@@ -500,9 +494,7 @@ nav a.active {
   .home h2 { font-size: 26px; }
   .features { grid-template-columns: 1fr; }
   .feature.wide { grid-column: auto; }
-  .feature img,
-  .feature img.top,
-  .feature img.map { height: auto; }
+  .feature img { height: auto; }
   .reel-video { border-radius: 12px; }
   .band { margin-top: 56px; padding: 44px 0; }
   .section { padding-top: 56px; }
