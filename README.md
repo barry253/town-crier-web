@@ -9,7 +9,8 @@ Public web content for Town Crier, the audio-first driving companion app for iPh
 - **`privacy.html`** — privacy policy at `/privacy`
 - **`delete-data.html`** — data deletion at `/delete-data`
 - **`style.css`** — site-wide stylesheet
-- **`assets/`** — store badges, screenshots, icons, `og-image.jpg` (1200×630 share card), self-hosted IBM Plex Sans in `assets/fonts/`
+- **`assets/`** — store badges, screenshots, promo reel (`town-crier-reel.mp4`, music credit required beside it), icons, `og-image.jpg` (1200×630 share card), self-hosted IBM Plex Sans in `assets/fonts/`
+- **`functions/`** — a Cloudflare Pages Function that lets browsers request parts of the promo reel; Safari can't play it otherwise
 
 ## Deploy
 
